@@ -1,0 +1,16 @@
+flask
+flask-cors
+mysql-connector-python
+requests
+python-dotenv
+gunicorn
+
+
+# | Package                    | Purpose                                                                                                                            |
+# | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+# | **flask**                  | The main backend web framework for handling routes and API logic.                                                                  |
+# | **flask-cors**             | Enables CORS (Cross-Origin Resource Sharing) — allows your frontend (running on a different port or container) to call Flask APIs. |
+# | **mysql-connector-python** | MySQL database driver to connect Flask with MySQL.                                                                                 |
+# | **requests**               | Used to fetch real-time weather data from the external OpenWeatherMap API.                                                         |
+# | **python-dotenv**          | Loads environment variables from a .env file, useful for managing sensitive info like API keys and DB credentials.                |
+# | **gunicorn**               | A production-ready WSGI server for running the Flask application.                                                                    |
